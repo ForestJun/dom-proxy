@@ -1,0 +1,13 @@
+{
+  "name": "chatgpt-dom-proxy",
+  "version": "1.0.0",
+  "description": "Pure DOM simulation bridge: ChatGPT Web → local OpenAI-compatible API",
+  "type": "module",
+  "scripts": {
+    "start": "node api-server.mjs",
+    "server": "node api-server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

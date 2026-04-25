@@ -1,0 +1,58 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f0f11;
+  color: #e4e4e7;
+  width: 260px;
+}
+
+.popup { padding: 1rem; }
+
+h1 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, #22d3ee, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot.on { background: #22c55e; box-shadow: 0 0 6px #22c55e; }
+.dot.off { background: #71717a; }
+
+.stats {
+  font-size: 0.75rem;
+  color: #71717a;
+  margin-top: 0.25rem;
+  padding-left: 1rem;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 0.75rem;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #22d3ee;
+  color: #000;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn:hover { background: #06b6d4; }

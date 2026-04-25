@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT DOM Proxy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <h1>🔗 DOM Proxy</h1>
+    <div class="row">
+      <span class="dot" id="bridgeDot"></span>
+      <span id="bridgeStatus">检查中…</span>
+    </div>
+    <div class="row">
+      <span class="dot" id="tabDot"></span>
+      <span id="tabStatus">检查中…</span>
+    </div>
+    <div class="row stats">
+      <span id="statsText">请求: 0 | 错误: 0</span>
+    </div>
+    <button id="openBridge" class="btn">打开 Bridge</button>
+  </div>
+  <script type="module" src="popup.mjs"></script>
+</body>
+</html>
